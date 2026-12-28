@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "realisticanimals",
+    "name": "Realistic Animals",
+    "description": "Adds realistic, articulated animals with natural animations alongside vanilla mobs.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["RealisticAnimals"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
