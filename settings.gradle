@@ -3,13 +3,16 @@ pluginManagement {
         maven {
             name = 'GTNH Maven'
             url = 'https://nexus.gtnewhorizons.com/repository/public/'
-            mavenContent {
-                includeGroup('com.gtnewhorizons')
-                includeGroupByRegex('com\\.gtnewhorizons\\..+')
-            }
         }
         gradlePluginPortal()
         mavenCentral()
+    }
+    resolutionStrategy {
+        eachPlugin {
+            if (requested.id.id == 'com.gtnewhorizons.retrofuturagradle') {
+                useModule("com.gtnewhorizons:retrofuturagradle:${requested.version}")
+            }
+        }
     }
 }
 
