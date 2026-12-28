@@ -29,7 +29,7 @@ jobs:
           distribution: 'temurin'
           java-version: '8'
 
-      - name: Set up Java 17
+      - name: Set up Java 21
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
@@ -38,7 +38,7 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '7.6.4'
+          gradle-version: '8.14.2'
 
       - name: Build mod JAR
         run: gradle -Dorg.gradle.jvmargs=-Xmx3g build --stacktrace --no-daemon
