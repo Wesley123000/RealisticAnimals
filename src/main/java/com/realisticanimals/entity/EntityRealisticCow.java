@@ -59,7 +59,7 @@ public class EntityRealisticCow extends EntityAnimal {
     }
 
     @Override
-    protected void playStepSound(int x, int y, int z, net.minecraft.block.Block block) {
+    protected void func_145780_a(int x, int y, int z, net.minecraft.block.Block block) {
         this.playSound("mob.cow.step", 0.15F, 1.0F);
     }
 
