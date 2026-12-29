@@ -21,7 +21,7 @@ public class ItemRealisticSpawnEgg extends Item {
     public ItemRealisticSpawnEgg() {
         this.setUnlocalizedName("realistic_cow_spawn_egg");
         this.setCreativeTab(CreativeTabs.tabMisc);
-        this.setTextureName(RealisticAnimalsMod.MODID + ":realistic_cow_spawn_egg");
+        this.setTextureName("spawn_egg");
     }
 
     @Override
